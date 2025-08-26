@@ -23,8 +23,8 @@ Before installing mods, ensure you have:
 
 ## Step 2: Download Mods
 ⚠️ **Only use trusted sources!** Recommended sites:
-- [CurseForge](https://www.curseforge.com/minecraft/mc-mods)
-- [Modrinth](https://modrinth.com/mods)
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/quality-railway)
+- [Modrinth](https://modrinth.com/mod/quality-railway)
 
 **Important checks**:
 - ✅ Mod matches your Minecraft version
