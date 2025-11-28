@@ -27,7 +27,7 @@ Quality Railway adds meticulously crafted Chinese railway vehicles, functional 
 
 - Low-Pitched Electric Horn: Deep, modern horn for electric locomotives.
 
-## Designed for Integration:
+## Compatibility:
 🔧 This is a content add-on, not a full rail system. Quality Railway shines when paired with established infrastructure mods:
 
 Create: Leverage kinetic power for moving trains.
@@ -43,6 +43,9 @@ Enhancing freight operations in Create/MTR worlds
 Adding cultural authenticity to server projects
 
 Railway enthusiasts & detail-oriented builders
+| Create Mod Version | Quality Raiway Version/1.21.1 | Quality Raiway Version/1.20.1 | Quality Raiway Version/1.19.2 | Quality Raiway Version/1.18.2 |
+| ------------------ | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
+| Needless | From 1.5.1-release,To 1.5.1-release | From 1.1-release,To 1.5.1-release | From 1.1-release,To 1.5.1-release | From 1.0-beta,To 1.5.1-release |
 
 ## Support & Feedback:
 Encounter issues? Please report bugs or crashes on our [Github issuse](https://github.com/rtmmtr2/Quality-Railway/issues) page.For general questions, comment below!
