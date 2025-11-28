@@ -45,8 +45,7 @@ Adding cultural authenticity to server projects
 Railway enthusiasts & detail-oriented builders
 
 ## Support & Feedback:
-Encounter issues? Please report bugs or crashes on our Github issuse page (link required). For general questions, comment below!
-
+Encounter issues? Please report bugs or crashes on our [Github issuse](https://github.com/rtmmtr2/Quality-Railway/issues) page.For general questions, comment below!
 ## Localization (Translation) Work:  
 Quality Railway now uses [Crowdin](https://crowdin.com/project/quality-railway/invite?h=872f9d1032868290729a32f455f62aab2618924) for localization work, and we welcome all players to participate.
 
