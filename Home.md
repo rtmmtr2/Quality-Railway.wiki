@@ -27,6 +27,16 @@ Quality Railway adds meticulously crafted Chinese railway vehicles, functional 
 
 - Low-Pitched Electric Horn: Deep, modern horn for electric locomotives.
 
+### Ticket System:
+
+- Red Ticket: Classic nostalgic old-style ticket.
+
+- Blue Ticket: New magnetic medium ticket.
+
+- Ticket Machine: National Railway-style ticket vending machine, right-click to purchase tickets.
+
+- Depart/Arrive Gates: Used for ticket inspection, helping to complete your railway ticket system.
+
 ## Compatibility:
 🔧 This is a content add-on, not a full rail system. Quality Railway shines when paired with established infrastructure mods:
 
@@ -45,19 +55,20 @@ Adding cultural authenticity to server projects
 Railway enthusiasts & detail-oriented builders
 | Create Mod Version | Quality Raiway Version/1.21.1 | Quality Raiway Version/1.20.1 | Quality Raiway Version/1.19.2 | Quality Raiway Version/1.18.2 |
 | ------------------ | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
-| Needless | From 1.5.1-release,To 1.5.1-release | From 1.1-release,To 1.5.1-release | From 1.1-release,To 1.5.1-release | From 1.0-beta,To 1.5.1-release |
+| Needless | From 1.5.1-release,To 1.5.2-release | From 1.1-release,To 1.5.2-release | From 1.1-release,To 1.5.2-release | From 1.0-beta,To 1.5.2-release |
+
 
 ## Support & Feedback:
 Encounter issues? Please report bugs or crashes on our [Github issuse](https://github.com/rtmmtr2/Quality-Railway/issues) page.For general questions, comment below!
+
 ## Localization (Translation) Work:  
 Quality Railway now uses [Crowdin](https://crowdin.com/project/quality-railway/invite?h=872f9d1032868290729a32f455f62aab2618924) for localization work, and we welcome all players to participate.
 
 ## Pictures
-![alt](https://github.com/user-attachments/assets/293d47ba-6ac3-4784-80ff-c54ec65a691a)
-![alt](https://github.com/user-attachments/assets/5eacf110-02c8-4280-86fc-5fcd194992ee)
-![alt](https://github.com/user-attachments/assets/c24eeffb-d24b-4315-b2f4-ee0e001b34b0)
-![alt](https://github.com/user-attachments/assets/8a70fe17-82a4-4d4d-afb9-f94c76e93854)
-![alt](https://github.com/user-attachments/assets/556b1473-1730-43fc-ae33-9abc46d62620)
-![alt](https://github.com/user-attachments/assets/783042bb-b36f-4f4e-9a2e-eb65773cc793)
+<img width="1680" height="987" alt="p7" src="https://github.com/user-attachments/assets/293d47ba-6ac3-4784-80ff-c54ec65a691a" />
+<img width="2560" height="1440" alt="p1" src="https://github.com/user-attachments/assets/5eacf110-02c8-4280-86fc-5fcd194992ee" />
+<img width="2560" height="1440" alt="p2" src="https://github.com/user-attachments/assets/c24eeffb-d24b-4315-b2f4-ee0e001b34b0" />
+<img width="1680" height="987" alt="p5" src="https://github.com/user-attachments/assets/8a70fe17-82a4-4d4d-afb9-f94c76e93854" />
+<img width="1680" height="987" alt="p4" src="https://github.com/user-attachments/assets/556b1473-1730-43fc-ae33-9abc46d62620" />
+<img width="1680" height="987" alt="p6" src="https://github.com/user-attachments/assets/783042bb-b36f-4f4e-9a2e-eb65773cc793" />
 Images may contain some KUAYUE MOD content.
-
