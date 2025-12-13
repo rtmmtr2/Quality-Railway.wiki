@@ -29,7 +29,7 @@ Generally, when a player right-clicks the Ticket Machine Block:
 
 ---
 
-## Arrive Gate Block Right
+## Depart Gate Block Right
 
 Generally, the Arrive Gate Block Right follows this logic:
 
@@ -44,7 +44,7 @@ Therefore, pressure plates are typically placed in front of the gate for use.
 
 ---
 
-## Depart Gate Block Right
+## Arrive Gate Block Right
 
 Generally, the Depart Gate Block Right operates with the same logic as the Arrive Gate Block Right, but it **consumes one ticket from the player's inventory** when it "opens".
 
