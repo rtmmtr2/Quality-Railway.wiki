@@ -1,4 +1,4 @@
-# Ticket System Tutorial
+# About Tutorial
 
 This tutorial is designed to help players quickly get started with the ticket system in this mod. It was jointly compiled by the Quality Rails Mod development team.
 
